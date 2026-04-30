@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GTXZone")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+200bd720bc87045fccec161a5a687f9298071f6d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7454e866a3a77b025e3b1b366c20fd7cfc79317f")]
 [assembly: System.Reflection.AssemblyProductAttribute("GTXZone")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GTXZone")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -16,8 +16,8 @@
           "Microsoft.EntityFrameworkCore.SqlServer": "10.0.5",
           "Microsoft.EntityFrameworkCore.Tools": "10.0.5",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "10.0.1",
-          "Swashbuckle.AspNetCore": "10.1.7",
-          "Supabase": "1.1.1"
+          "Supabase": "1.1.1",
+          "Swashbuckle.AspNetCore": "10.1.7"
         },
         "runtime": {
           "GTXZone.dll": {}
