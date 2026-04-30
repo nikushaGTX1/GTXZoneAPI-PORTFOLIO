@@ -1,0 +1,1 @@
+GTXZoneAPI-PORTFOLIO is a portfolio project demonstrating my ability to build scalable web applications with clean UI and efficient backend integration. The platform organizes and presents software resources in a simple and accessible way.
